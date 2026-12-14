@@ -26,7 +26,7 @@ Engineering software since the dial-up era. Led front-end for [Stepik](https://g
 
 ### 🖨️ 3D printing
 
-- [**flipper-wifi-bridge**](https://github.com/H1D/flipper-wifi-bridge) — A Wi-Fi module that plugs into the Flipper Zero GPIO header. Includes ESP32-C3 firmware, a Flipper client library and a two-piece 3D-printed enclosure with a sliding tray.
+- [**flipper-wifi-bridge**](https://github.com/H1D/flipper-wifi-bridge) — A Wi-Fi module that plugs into the Flipper Zero GPIO header. Includes ESP32-C3 firmware, a Flipper client library and a 3D-printed sleeve and sliding tray secured by a filament pin.
 - [**filament-booth**](https://github.com/H1D/filament-booth) — Product photos of 3D-printed parts in a browser tab. Slices the STL and path traces every bead with Blender's Cycles in WebAssembly. Has an MCP server, so a coding agent can take the photos. [booth.artems.net](https://booth.artems.net)
 - [**calipr**](https://github.com/H1D/calipr) — Browser-based measurement tool using screen only. Credit-card calibration, SVG export. [calipr.artems.net](https://calipr.netlify.app/)
 
